@@ -9,7 +9,7 @@ Repositório oficial dos jogos, protótipos, tutoriais, plugins e experimentos d
 - [**Panik**](https://github.com/GuaraProductions/Panik) — Jogo de terror em primeira pessoa inspirado em Slender, com terreno Terrain3D e inimigos com mecânicas de olhar e teleporte.
 - [**Sinuca com Godot e Rust**](https://github.com/GuaraProductions/sinuca-com-godot-e-rust) — Jogo de sinuca 3D com física Jolt, prévia de trajetória e bot, escrito em Rust via GDExtension (`gdext`).
 - [**Midnight Guará**](https://github.com/GuaraProductions/midnight-guara) — Endless runner de carro em estilo arcade feito para Godot Mobile.
-- [**Christmas Clicker**](https://github.com/GuaraProductions/christmas-clicker) — Jogo clicker + tycoon com tema natalino e loja de melhorias.
+- [**Christmas Clicker**](https://github.com/GuaraProductions/christmas-clicker) — Jogo clicker + tycoon com tema natalino e loja de presentes.
 - [**Tower Defense 2D**](https://github.com/GuaraProductions/towerdefensegodot) — Protótipo de Tower Defense 2D com ondas de inimigos, torres e projéteis.
 - [**Pong 3D Multiplayer**](https://github.com/GuaraProductions/Pong3DMultiplayer) — Implementação 3D do clássico Pong com suporte a multiplayer.
 - [**O Jogo Mais Difícil do C#**](https://github.com/GuaraProductions/JogoMaisDificilCSharp) — Recriação 3D de *"O Jogo Mais Difícil do Mundo"* na Godot 4.8 .NET com C#.
