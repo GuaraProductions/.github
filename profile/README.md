@@ -1,3 +1,5 @@
+![Guará Produções — Jogos, Tutoriais, Plugins e Godot 4.8](banner.png)
+
 ## Seja bem-vindo ao Guará Produções! 👋
 
 Repositório oficial dos jogos, protótipos, tutoriais, plugins e experimentos da **Guará Produções**, uma organização dedicada para postar material relacionado ao canal Guará Programador — com foco principal na **Godot Engine** (GDScript, C#/.NET, C++ e Rust).
