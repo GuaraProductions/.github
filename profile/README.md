@@ -1,10 +1,11 @@
 ## Seja bem-vindo ao Guará Produções! 👋
 
-Repositório oficial dos jogos, protótipos, tutoriais, plugins e experimentos da **Guará Produções**, uma organização dedicada para postar material relacionado ao canal Guará Programador — com foco principal em **Godot Engine 4.8** (GDScript, C#/.NET, C++ e Rust).
+Repositório oficial dos jogos, protótipos, tutoriais, plugins e experimentos da **Guará Produções**, uma organização dedicada para postar material relacionado ao canal Guará Programador — com foco principal na **Godot Engine** (GDScript, C#/.NET, C++ e Rust).
+
+Versão dos projetos: 4.8
 
 ---
-
-### 🎮 Jogos e Protótipos Jogáveis (Godot 4.8)
+### 🎮 Jogos e Protótipos Jogáveis
 
 - [**Panik**](https://github.com/GuaraProductions/Panik) — Jogo de terror em primeira pessoa inspirado em Slender, com terreno Terrain3D e inimigos com mecânicas de olhar e teleporte.
 - [**Sinuca com Godot e Rust**](https://github.com/GuaraProductions/sinuca-com-godot-e-rust) — Jogo de sinuca 3D com física Jolt, prévia de trajetória e bot, escrito em Rust via GDExtension (`gdext`).
@@ -12,14 +13,14 @@ Repositório oficial dos jogos, protótipos, tutoriais, plugins e experimentos d
 - [**Christmas Clicker**](https://github.com/GuaraProductions/christmas-clicker) — Jogo clicker + tycoon com tema natalino e loja de presentes.
 - [**Tower Defense 2D**](https://github.com/GuaraProductions/towerdefensegodot) — Protótipo de Tower Defense 2D com ondas de inimigos, torres e projéteis.
 - [**Pong 3D Multiplayer**](https://github.com/GuaraProductions/Pong3DMultiplayer) — Implementação 3D do clássico Pong com suporte a multiplayer.
-- [**O Jogo Mais Difícil do C#**](https://github.com/GuaraProductions/JogoMaisDificilCSharp) — Recriação 3D de *"O Jogo Mais Difícil do Mundo"* na Godot 4.8 .NET com C#.
-- [**Furry Souls**](https://github.com/GuaraProductions/furry-souls) — Protótipo de jogo de ação inspirado em Souls-like na Godot 4.8.
+- [**O Jogo Mais Difícil do C#**](https://github.com/GuaraProductions/JogoMaisDificilCSharp) — Recriação 3D de *"O Jogo Mais Difícil do Mundo"* na Godot .NET com C#.
+- [**Furry Souls**](https://github.com/GuaraProductions/furry-souls) — Protótipo de jogo de ação inspirado em Souls-like na Godot.
 - [**FirstPerson_Test**](https://github.com/GuaraProductions/FirstPerson_Test) — Experimento de movimentação e câmera em primeira pessoa 3D.
 - [**First Project in Godot**](https://github.com/GuaraProductions/first-project-in-godot) — Meu primeiro projeto na Godot: um Action RPG 2D em pixel art (migrado da Godot 3.2 para 4.8).
 
 ---
 
-### 📚 Tutoriais, Estudos e Projetos Demonstrativos (Godot 4.8)
+### 📚 Tutoriais, Estudos e Projetos Demonstrativos
 
 - [**From Zero to Godot**](https://github.com/GuaraProductions/From-Zero-to-Godot) — Curso interativo com e-book, listas de exercícios e Test Runner integrado no Editor para aprender GDScript do zero.
 - [**Behavior Tree no Godot (LimboAI)**](https://github.com/GuaraProductions/behavior-tree-godot) — Demo 3D estilo Survival Horror usando Behavior Trees com LimboAI (zumbis, inventário, parceiro co-op e chefe Tyrant em um helipad).
@@ -31,7 +32,7 @@ Repositório oficial dos jogos, protótipos, tutoriais, plugins e experimentos d
 - [**Demonstração de Áudio**](https://github.com/GuaraProductions/demonstracao-audio) — Exemplos de gerenciamento de trilhas, efeitos sonoros e barramentos de áudio.
 - [**Demonstração de DLCs**](https://github.com/GuaraProductions/dlcs-demonstracao) — Carregamento dinâmico de pacotes `.pck` como conteúdo adicional (DLC) na Godot.
 - [**Integração com Nakama (GDScript)**](https://github.com/GuaraProductions/Nakama-Integration-Tutorial-Guara) — Template de projeto Godot integrado ao servidor multiplayer Nakama.
-  - [**Versão em C# (.NET)**](https://github.com/GuaraProductions/Nakama-cSharp-Tutorial) — Multiplayer com Nakama em C# (`Godot 4.8 .NET`).
+  - [**Versão em C# (.NET)**](https://github.com/GuaraProductions/Nakama-cSharp-Tutorial) — Multiplayer com Nakama em C# (`Godot .NET`).
 - [**Splitscreen Multiplayer**](https://github.com/GuaraProductions/splitscreen-multiplayer-godot) — Como fazer um jogo com tela dividida (*splitscreen*) na Godot.
 
 ---
